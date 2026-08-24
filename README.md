@@ -1,10 +1,10 @@
-# Emiliano Cabañas Prieto
+# Emiliano Cabanas Prieto
 
-**Cybersecurity Trainee · IT Engineering student — Querétaro, México**
+**Cybersecurity Trainee @ TGK Cybersecurity Business · IT Engineering student — Querétaro, México**
 
 ![Location](https://img.shields.io/badge/based_in-Querétaro%2C_México-0a1220?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-Blue_Team_%7C_Offensive_Security-2dd4bf?style=flat-square)
-![Status](https://img.shields.io/badge/status-open_to_opportunities-2dd4bf?style=flat-square)
+![Currently](https://img.shields.io/badge/currently-%40_TGK_Cybersecurity_Business-2dd4bf?style=flat-square)
 
 I work on the Antivirus & Penetration Testing side: deploying detection, breaking web applications in authorized environments, and documenting what I find so the next person doesn't start from zero.
 
@@ -44,7 +44,12 @@ I work on the Antivirus & Penetration Testing side: deploying detection, breakin
 
 ## Currently learning
 
-Detection engineering, Sigma rules, and the offensive side of Active Directory.
+Red team tradecraft, mapped to MITRE ATT&CK:
+
+- **Active Directory attack paths** — Kerberoasting, AS-REP Roasting, ACL abuse, delegation attacks
+- **Lateral movement & privilege escalation** — Pass-the-Hash, Pass-the-Ticket, BloodHound path analysis
+- **C2 frameworks** and post-exploitation tradecraft
+- **AV/EDR evasion** — understanding detection from the other side of the SIEM I deploy
 
 ---
 
